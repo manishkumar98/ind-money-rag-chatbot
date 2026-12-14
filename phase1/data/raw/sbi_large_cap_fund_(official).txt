@@ -1,5 +1,5 @@
 Source URL: https://www.sbimf.com/sbimf-scheme-details/sbi-large-cap-fund-(formerly-known-as-sbi-bluechip-fund)-43
-Scraped Date: 2026-12-07 05:03:20
+Scraped Date: 2026-12-14 11:26:58
 --------------------------------------------------
 Join Us
 For distributor
@@ -22,10 +22,10 @@ EQUITY
 Open Ended
 VERY HIGH Risk
 Returns for Regular-Growth
-11.13%
+11.68%
 Since Inception
 Returns for Direct growth
-13.76%
+14.58%
 Since Inception
 AUM as on 30 Nov 2026
 ₹58221.86Cr
@@ -46,9 +46,9 @@ Invest Find an AMFI Certified Distributor
 Historical NAV
 SBI Large Cap Fund (Formerly known as SBI Bluechip Fund) - Regular Plan - Growth
 1 Year
-NAV as on Dec 04, 2026
+NAV as on Dec 11, 2026
 
-₹ 98.5046 (+0.32% one day change)
+₹ 99.0752 (+0.79% one day change)
 
 Past Performance may or may not be sustained in future
 AI Overview of SBI Large Cap Fund (Formerly known as SBI Bluechip Fund)
