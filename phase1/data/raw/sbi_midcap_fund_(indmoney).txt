@@ -1,11 +1,11 @@
 Source URL: https://www.indmoney.com/mutual-funds/sbi-midcap-fund-direct-growth-3129
-Scraped Date: 2026-12-14 11:28:26
+Scraped Date: 2026-12-21 03:02:51
 --------------------------------------------------
 www.indmoney.com
 Performing security verification
 
 This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
 
-Ray ID: a69cdd53cab1d8f3
+Ray ID: a6d3a654d90667bc
 Performance and Security by Cloudflare
 Privacy

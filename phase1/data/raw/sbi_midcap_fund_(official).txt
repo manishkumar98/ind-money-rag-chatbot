@@ -1,5 +1,5 @@
 Source URL: https://www.sbimf.com/sbimf-scheme-details/SBI-Midcap-Fund-34
-Scraped Date: 2026-12-14 11:27:56
+Scraped Date: 2026-12-21 03:02:19
 --------------------------------------------------
 Join Us
 For distributor
@@ -46,11 +46,14 @@ Invest Find an AMFI Certified Distributor
 Historical NAV
 SBI Midcap Fund - Regular Plan - Growth
 1 Year
-NAV as on Dec 11, 2026
+NAV as on Dec 18, 2026
 
-₹ 236.034 (+0.34% one day change)
+₹ 237.0949 (+0.71% one day change)
 
 Past Performance may or may not be sustained in future
+AI Overview of SBI Midcap Fund
+Loading AI overview…
+Disclaimer
 Investment Criteria
 Min Lumpsum
 
