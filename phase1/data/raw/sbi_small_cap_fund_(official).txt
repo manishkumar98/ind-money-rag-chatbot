@@ -1,5 +1,5 @@
 Source URL: https://www.sbimf.com/sbimf-scheme-details/SBI-Small-Cap-Fund-329
-Scraped Date: 2026-12-21 03:02:04
+Scraped Date: 2026-12-28 03:50:11
 --------------------------------------------------
 Join Us
 For distributor
@@ -46,9 +46,9 @@ Invest Find an AMFI Certified Distributor
 Historical NAV
 SBI Small Cap Fund - Regular Plan - Growth
 1 Year
-NAV as on Dec 18, 2026
+NAV as on Dec 24, 2026
 
-₹ 185.2112 (+0.89% one day change)
+₹ 183.2914 (-0.28% one day change)
 
 Past Performance may or may not be sustained in future
 AI Overview of SBI Small Cap Fund

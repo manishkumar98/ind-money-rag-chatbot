@@ -1,11 +1,11 @@
 Source URL: https://www.indmoney.com/mutual-funds/sbi-long-term-equity-fund-direct-growth-2754
-Scraped Date: 2026-12-21 03:02:38
+Scraped Date: 2026-12-28 03:50:44
 --------------------------------------------------
 www.indmoney.com
 Performing security verification
 
 This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
 
-Ray ID: a6d3a606ff8467bc
+Ray ID: a70d9a1f7d3ad688
 Performance and Security by Cloudflare
 Privacy

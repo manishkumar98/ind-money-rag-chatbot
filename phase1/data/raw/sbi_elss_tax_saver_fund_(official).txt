@@ -1,5 +1,5 @@
 Source URL: https://www.sbimf.com/sbimf-scheme-details/SBI-ELSS-Tax-Saver-Fund-(formerly-known-as-SBI-Long-Term-Equity-Fund)-3
-Scraped Date: 2026-12-21 03:01:50
+Scraped Date: 2026-12-28 03:49:57
 --------------------------------------------------
 Join Us
 For distributor
@@ -47,9 +47,9 @@ Invest Find an AMFI Certified Distributor
 Historical NAV
 SBI ELSS Tax Saver Fund (formerly known as SBI Long Term Equity Fund) -Regular Plan - Growth
 1 Year
-NAV as on Dec 18, 2026
+NAV as on Dec 24, 2026
 
-₹ 445.97 (+0.37% one day change)
+₹ 435.9212 (-0.88% one day change)
 
 Past Performance may or may not be sustained in future
 Investment Criteria

@@ -1,11 +1,11 @@
 Source URL: https://www.indmoney.com/mutual-funds/sbi-small-cap-fund-direct-plan-growth-3603
-Scraped Date: 2026-12-21 03:02:44
+Scraped Date: 2026-12-28 03:50:51
 --------------------------------------------------
 www.indmoney.com
 Performing security verification
 
 This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
 
-Ray ID: a6d3a62e897c17b8
+Ray ID: a70d9a45294ac987
 Performance and Security by Cloudflare
 Privacy
